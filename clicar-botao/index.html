@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="style.css">
+    <title>Primeiro-botão-JS</title>
+</head>
+<body>
+    <main>
+        <div id="text_original">
+            <p>Clique no botão</p>
+        </div>
+        <input type="button" value="ok" onclick="ClicarBotão()">
+        <div id="result" style="display: none;">
+            <p></p>
+        </div>
+    </main>
+
+    <script>
+        function ClicarBotão(){
+            let result = document.getElementById(`result`)
+            result.style.display = `block`
+            result.innerHTML = `Parabéns, você clicou no botão`
+        }
+        
+    </script>
+</body>
+</html>
